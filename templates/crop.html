@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Crop Recommendation</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌾 AI Crop Recommendation</h1>
+
+    <form method="POST">
+
+        <label>Soil Type</label><br><br>
+
+        <select name="soil">
+            <option>Loamy</option>
+            <option>Sandy</option>
+            <option>Clay</option>
+        </select>
+
+        <br><br>
+
+        <label>Rainfall (mm)</label><br><br>
+
+        <input type="number"
+               name="rainfall"
+               required>
+
+        <br><br>
+
+        <label>Temperature (°C)</label><br><br>
+
+        <input type="number"
+               name="temperature"
+               required>
+
+        <br><br>
+
+        <button type="submit">
+            Predict Crop
+        </button>
+
+    </form>
+
+    {% if prediction %}
+
+        <h2>
+            Recommended Crop:
+            {{ prediction }}
+        </h2>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

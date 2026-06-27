@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 DHARTI Dashboard</h1>
+
+<div class="dashboard-grid">
+
+<div class="dashboard-card">
+<h2>🌾 Crop</h2>
+<p>Rice</p>
+</div>
+
+<div class="dashboard-card">
+<h2>💧 Water</h2>
+<p>5000 Liters</p>
+</div>
+
+<div class="dashboard-card">
+<h2>🌦 Weather</h2>
+<p>32°C</p>
+</div>
+
+<div class="dashboard-card">
+<h2>🚨 Disaster</h2>
+<p>Low Risk</p>
+</div>
+
+<div class="dashboard-card">
+<h2>💰 Income</h2>
+<p>₹75,000</p>
+</div>
+
+<div class="dashboard-card">
+<h2>🤖 AI Accuracy</h2>
+<p>98%</p>
+</div>
+
+<h1 style="margin-top:50px;">📈 Farm Analytics</h1>
+
+<div class="chart-container">
+
+<div class="chart-box">
+
+<h2>Water Usage</h2>
+
+<img src="https://quickchart.io/chart?c={type:'bar',data:{labels:['Rice','Wheat','Millet'],datasets:[{label:'Water(L)',data:[5000,3000,2000]}]}}">
+
+</div>
+
+<div class="chart-box">
+
+<h2>Crop Distribution</h2>
+
+<img src="https://quickchart.io/chart?c={type:'pie',data:{labels:['Rice','Wheat','Millet'],datasets:[{data:[45,35,20]}]}}">
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</body>
+
+</html>

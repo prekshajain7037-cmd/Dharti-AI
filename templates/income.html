@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Income Prediction</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💰 Smart Income Predictor</h1>
+
+<form action="/income" method="POST">
+
+<label>Crop Name</label>
+<input type="text" name="crop" required>
+
+<br><br>
+
+<label>Expected Yield (Quintals)</label>
+<input type="number" name="yield" required>
+
+<br><br>
+
+<label>Market Price (₹/Quintal)</label>
+<input type="number" name="price" required>
+
+<br><br>
+
+<button type="submit">
+Calculate Income
+</button>
+
+</form>
+
+{% if income %}
+
+<div class="result">
+
+<h2>Estimated Income</h2>
+
+<h3>{{ crop }}</h3>
+
+<h2>₹ {{ income }}</h2>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>
